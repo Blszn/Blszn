@@ -102,11 +102,12 @@ Learning, experimenting and exploring cybersecurity.
 
 ## `CONTRIBUTION GRAPH`
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Blszn&bg_color=000000&color=00ff66&line=00ff66&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://ghchart.rshah.org/00ff66/Blszn" width="100%" />
 
-</div>
+</div
 
 ---
 
